@@ -1,9 +1,9 @@
 export const profile = {
   name: "Şule Hanne Kurt",
   firstName: "Şule",
-  education: "Nutrition and Dietetics",
+  education: "BS Food Science",
   educationInstitution: "Gazi University · 2025",
-  additionalEducation: "Cookery",
+  additionalEducation: "Cookery and Culinary Arts",
   additionalEducationInstitution: "Anadolu University",
   email: "sulehannek@gmail.com",
   linkedin: "https://www.linkedin.com/in/sule-hanne-kurt-b7618b213?utm_source=share_via&utm_content=profile&utm_medium=member_android",
