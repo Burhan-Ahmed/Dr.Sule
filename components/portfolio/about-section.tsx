@@ -1,12 +1,17 @@
 import { ChefHat, GraduationCap } from "lucide-react";
-import type { PortfolioCopy } from "@/data/portfolio-content";
+import { profile } from "@/data/profile";
+import type {
+  PortfolioCopy,
+  PortfolioLocale,
+} from "@/data/portfolio-content.en";
 import { Card, CardContent } from "@/components/ui/card";
 
 type AboutSectionProps = {
   copy: PortfolioCopy["about"];
+  locale: PortfolioLocale;
 };
 
-export function AboutSection({ copy }: AboutSectionProps) {
+export function AboutSection({ copy, locale }: AboutSectionProps) {
   return (
     <section
       className="mx-auto grid max-w-7xl gap-10 px-5 py-16 sm:px-8 sm:py-20 lg:grid-cols-12 lg:gap-16 lg:px-12"
@@ -39,10 +44,11 @@ export function AboutSection({ copy }: AboutSectionProps) {
                   {copy.educationLabel}
                 </p>
                 <p className="mt-1 text-base font-bold text-foreground">
-                  {copy.degree}
+                  {profile.education.primary.qualification[locale]}
                 </p>
                 <p className="mt-1 text-sm text-muted-foreground">
-                  {copy.institution}
+                  {profile.education.primary.institution[locale]} ·{" "}
+                  {profile.education.primary.year}
                 </p>
               </div>
             </CardContent>
@@ -57,10 +63,10 @@ export function AboutSection({ copy }: AboutSectionProps) {
                   {copy.additionalStudyLabel}
                 </p>
                 <p className="mt-1 text-base font-bold text-foreground">
-                  {copy.additionalStudy}
+                  {profile.education.additional.qualification[locale]}
                 </p>
                 <p className="mt-1 text-sm text-muted-foreground">
-                  {copy.additionalInstitution}
+                  {profile.education.additional.institution[locale]}
                 </p>
               </div>
             </CardContent>

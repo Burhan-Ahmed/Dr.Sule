@@ -9,9 +9,10 @@ import { ResearchSection } from "@/components/portfolio/research-section";
 import { SiteFooter } from "@/components/portfolio/site-footer";
 import { SiteHeader } from "@/components/portfolio/site-header";
 import {
-  portfolioContent,
+  englishPortfolioContent,
   type PortfolioLocale,
-} from "@/data/portfolio-content";
+} from "@/data/portfolio-content.en";
+import { turkishPortfolioContent } from "@/data/portfolio-content.tr";
 
 type HomeProps = {
   searchParams: Promise<{ lang?: string | string[] }>;
@@ -20,14 +21,15 @@ type HomeProps = {
 export default async function Home({ searchParams }: HomeProps) {
   const { lang } = await searchParams;
   const locale: PortfolioLocale = lang === "tr" ? "tr" : "en";
-  const content = portfolioContent[locale];
+  const content =
+    locale === "tr" ? turkishPortfolioContent : englishPortfolioContent;
 
   return (
     <main className="overflow-hidden" lang={locale}>
       <SiteHeader copy={content.header} locale={locale} />
-      <HeroSection copy={content.hero} />
+      <HeroSection copy={content.hero} locale={locale} />
       <QuoteBand copy={content.quote} />
-      <AboutSection copy={content.about} />
+      <AboutSection copy={content.about} locale={locale} />
       <ResearchSection copy={content.research} />
       <InterestsSection copy={content.interests} />
       <ApproachSection copy={content.approach} />

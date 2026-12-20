@@ -3,7 +3,7 @@ import {
   HeartHandshake,
   Microscope,
 } from "lucide-react";
-import type { PortfolioCopy } from "@/data/portfolio-content";
+import type { PortfolioCopy } from "@/data/portfolio-content.en";
 import {
   Card,
   CardDescription,

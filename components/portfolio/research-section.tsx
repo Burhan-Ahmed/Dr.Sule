@@ -1,5 +1,5 @@
 import { ArrowUpRight, BookOpen } from "lucide-react";
-import type { PortfolioCopy } from "@/data/portfolio-content";
+import type { PortfolioCopy } from "@/data/portfolio-content.en";
 import { Card, CardContent } from "@/components/ui/card";
 
 type ResearchSectionProps = {

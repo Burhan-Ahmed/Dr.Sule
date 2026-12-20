@@ -1,4 +1,4 @@
-import type { PortfolioCopy } from "@/data/portfolio-content";
+import type { PortfolioCopy } from "@/data/portfolio-content.en";
 
 type ApproachSectionProps = {
   copy: PortfolioCopy["approach"];

@@ -1,7 +1,10 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { profile } from "@/data/profile";
-import type { PortfolioCopy, PortfolioLocale } from "@/data/portfolio-content";
+import type {
+  PortfolioCopy,
+  PortfolioLocale,
+} from "@/data/portfolio-content.en";
 import { Button } from "@/components/ui/button";
 
 type SiteHeaderProps = {

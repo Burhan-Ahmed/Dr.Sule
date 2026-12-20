@@ -6,18 +6,19 @@ import {
   Sparkles,
 } from "lucide-react";
 import { profile } from "@/data/profile";
-import type { PortfolioCopy } from "@/data/portfolio-content";
+import type {
+  PortfolioCopy,
+  PortfolioLocale,
+} from "@/data/portfolio-content.en";
 import { Button } from "@/components/ui/button";
-import {
-  Card,
-  CardContent,
-} from "@/components/ui/card";
+import { Card, CardContent } from "@/components/ui/card";
 
 type HeroSectionProps = {
   copy: PortfolioCopy["hero"];
+  locale: PortfolioLocale;
 };
 
-export function HeroSection({ copy }: HeroSectionProps) {
+export function HeroSection({ copy, locale }: HeroSectionProps) {
   return (
     <section
       aria-labelledby="hero-title"
@@ -70,10 +71,11 @@ export function HeroSection({ copy }: HeroSectionProps) {
             />
             <div>
               <p className="text-sm font-bold text-foreground">
-                {copy.education}
+                {profile.education.primary.qualification[locale]}
               </p>
               <p className="mt-1 text-sm text-muted-foreground">
-                {copy.institution}
+                {profile.education.primary.institution[locale]} ·{" "}
+                {profile.education.primary.year}
               </p>
             </div>
           </div>

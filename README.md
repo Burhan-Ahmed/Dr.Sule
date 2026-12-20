@@ -13,9 +13,8 @@ Open [http://localhost:3000](http://localhost:3000) to view the site.
 
 ## Personalize your portfolio
 
-1. Update your name, contact details, and social links in `data/profile.ts`.
-2. Edit section content and translations in `data/portfolio-content.ts`, and update the matching components in `components/portfolio/`.
-3. Update your ORCID iD and Medium profile URL in `data/profile.ts`.
+1. Update your name, education, contact details, social links, ORCID iD, and Medium profile URL in `data/profile.ts`.
+2. Edit translated interface copy in `data/portfolio-content.en.ts` and `data/portfolio-content.tr.ts`, and update the matching components in `components/portfolio/`.
 4. Replace the hero portrait placeholder with your own licensed image when ready. Image guidance is in `public/images/README.md`.
 5. Update the page title and description in `app/layout.tsx`.
 6. Adjust theme colors in `app/globals.css` and component styling with Tailwind utilities in `components/portfolio/`.
@@ -42,11 +41,12 @@ components/
   ui/             # shadcn/ui Button and Card primitives
 data/
   profile.ts      # Editable profile and contact details
-  portfolio-content.ts # English and Turkish page copy
+  portfolio-content.en.ts # English page copy
+  portfolio-content.tr.ts # Turkish page copy
 lib/
   utils.ts        # Tailwind class-name utility
 public/
   images/         # Add portrait and portfolio images here
 ```
 
-This is a personal portfolio template, not a medical advice or patient-care platform. Replace all placeholder content with accurate qualifications and experience before publishing.
+This portfolio presents personal education, interests, and research; it is not medical advice or a patient-care platform. Review qualifications and project details before publishing.

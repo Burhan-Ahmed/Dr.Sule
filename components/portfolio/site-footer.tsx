@@ -1,6 +1,6 @@
 import { ArrowUpRight } from "lucide-react";
 import { profile } from "@/data/profile";
-import type { PortfolioCopy } from "@/data/portfolio-content";
+import type { PortfolioCopy } from "@/data/portfolio-content.en";
 
 type SiteFooterProps = {
   copy: PortfolioCopy["footer"];

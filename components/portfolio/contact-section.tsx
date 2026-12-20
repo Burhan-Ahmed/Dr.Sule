@@ -5,7 +5,7 @@ import {
   Mail,
 } from "lucide-react";
 import { profile } from "@/data/profile";
-import type { PortfolioCopy } from "@/data/portfolio-content";
+import type { PortfolioCopy } from "@/data/portfolio-content.en";
 import { Button } from "@/components/ui/button";
 import {
   Card,
