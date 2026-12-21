@@ -46,6 +46,73 @@
     @apply bg-background font-sans text-foreground antialiased;
   }
 
+  .portfolio-background {
+    background-color: var(--background);
+    background-image:
+      radial-gradient(
+        44rem 32rem at 8% 3%,
+        rgb(196 123 92 / 11%),
+        transparent 100%
+      ),
+      radial-gradient(
+        52rem 38rem at 94% 34%,
+        rgb(114 165 140 / 11%),
+        transparent 100%
+      ),
+      radial-gradient(
+        46rem 34rem at 6% 82%,
+        rgb(196 123 92 / 7%),
+        transparent 100%
+      ),
+      linear-gradient(
+        180deg,
+        #fbf8f2 0%,
+        #eff4ed 27%,
+        #faf2ec 51%,
+        #edf4ee 76%,
+        #faf7f1 100%
+      );
+  }
+
+  .hero-surface {
+    background-image:
+      radial-gradient(
+        ellipse at 82% 18%,
+        rgb(114 165 140 / 18%),
+        transparent 34rem
+      ),
+      radial-gradient(
+        ellipse at 12% 82%,
+        rgb(196 123 92 / 9%),
+        transparent 30rem
+      );
+  }
+
+  .goals-surface {
+    background-image:
+      radial-gradient(
+        ellipse at 12% 0%,
+        rgb(114 165 140 / 28%),
+        transparent 34rem
+      ),
+      radial-gradient(
+        ellipse at 100% 100%,
+        rgb(196 123 92 / 18%),
+        transparent 38rem
+      ),
+      linear-gradient(125deg, #193c33, #245c4b 56%, #1d4b3b);
+  }
+
+  .contact-surface {
+    background-image:
+      radial-gradient(
+        ellipse at 5% 0%,
+        rgb(255 255 255 / 70%),
+        transparent 30rem
+      ),
+      linear-gradient(120deg, #e8eee6, #f4f3ea 55%, #f8eee8);
+  }
+
   a,
   button {
     -webkit-tap-highlight-color: transparent;

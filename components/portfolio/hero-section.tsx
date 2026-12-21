@@ -1,8 +1,8 @@
 import {
+  ArrowDown,
   ArrowRight,
   Check,
   GraduationCap,
-  Mail,
   Sparkles,
 } from "lucide-react";
 import { profile } from "@/data/profile";
@@ -22,7 +22,7 @@ export function HeroSection({ copy, locale }: HeroSectionProps) {
   return (
     <section
       aria-labelledby="hero-title"
-      className="mx-auto grid max-w-7xl items-center gap-10 px-5 pb-16 pt-12 sm:px-8 sm:pb-20 sm:pt-16 lg:grid-cols-12 lg:gap-14 lg:px-12 lg:pb-20 lg:pt-16"
+      className="hero-surface mx-auto grid max-w-7xl items-center gap-10 px-5 pb-16 pt-12 sm:px-8 sm:pb-20 sm:pt-16 lg:grid-cols-12 lg:gap-14 lg:px-12 lg:pb-20 lg:pt-16"
       id="home"
     >
       <div className="lg:col-span-7">
@@ -56,8 +56,8 @@ export function HeroSection({ copy, locale }: HeroSectionProps) {
             className="h-12 px-5 text-sm sm:text-base"
             variant="outline"
           >
-            <a href={`mailto:${profile.email}`}>
-              <Mail aria-hidden="true" size={17} /> {copy.contact}
+            <a href="#contact">
+              <ArrowDown aria-hidden="true" size={17} /> {copy.contact}
             </a>
           </Button>
         </div>

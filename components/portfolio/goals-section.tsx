@@ -7,7 +7,7 @@ type GoalsSectionProps = {
 
 export function GoalsSection({ copy }: GoalsSectionProps) {
   return (
-    <section className="bg-primary py-16 text-primary-foreground sm:py-20">
+    <section className="goals-surface bg-primary py-16 text-primary-foreground sm:py-20">
       <div className="mx-auto max-w-4xl px-5 text-center sm:px-8">
         <p className="text-sm font-bold uppercase tracking-[0.16em] text-white/70">
           {copy.label}

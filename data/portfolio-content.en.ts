@@ -51,6 +51,16 @@ export const englishPortfolioContent = {
       "Proceedings of the XIIth International Congress on Nutrition and Dietetics",
     pages: "Pages 196–197 · 2026",
     action: "View the proceedings",
+    trainingTitle: "Nutrition, Exercise and Sports",
+    trainingProvider: "Wageningen University & Research",
+    trainingDate: "January 23 – February 16, 2025",
+    trainingTopics: [
+      "Exercise Physiology & Metabolism: Explored physiological and metabolic responses to exercise, interpreting current scientific research on energy metabolism, muscle protein synthesis, and ergogenic aids.",
+      "Evidence-Based Sports Nutrition: Evaluated the roles of macronutrients, micronutrients, hydration, and supplementation to develop science-backed nutritional strategies for athletic performance, recovery, and adaptation.",
+    ],
+    certificateIdLabel: "Certificate ID",
+    certificateId: "d2c52db9a5f84c0e839889a83890b949",
+    certificateAction: "View certificate",
   },
   interests: {
     label: "What matters to me",
@@ -64,9 +74,9 @@ export const englishPortfolioContent = {
           "Making nutrition science clear, useful, and welcoming for everyday life.",
       },
       {
-        title: "Food science",
+        title: "Sports nutrition",
         description:
-          "Understanding the research, ingredients, and processes behind the food we eat.",
+          "Exploring evidence-based approaches to fueling, hydration, and recovery around physical activity.",
       },
       {
         title: "Person-centred care",
@@ -115,6 +125,10 @@ export const englishPortfolioContent = {
     introduction:
       "I welcome students and mentors who care about food, science, and health.",
     onlineLabel: "Find me online",
+    saglikcaLabel: "Sağlıkça professional profile",
+    mantraLabel: "Mantra professional profile",
+    externalProfileNote:
+      "These are links to my profiles on third-party platforms, which also feature content from other dietitians.",
   },
   footer: {
     tagline: "Nutrition, dietetics, and people-first care.",

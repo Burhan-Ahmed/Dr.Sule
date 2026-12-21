@@ -19,7 +19,7 @@ const interestIcons = [BookOpen, Microscope, HeartHandshake];
 
 export function InterestsSection({ copy }: InterestsSectionProps) {
   return (
-    <section className="bg-[#edf2eb] py-16 sm:py-20" id="interests">
+    <section className="py-16 sm:py-20" id="interests">
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
         <div className="max-w-2xl">
           <p className="text-sm font-bold uppercase tracking-[0.16em] text-primary">

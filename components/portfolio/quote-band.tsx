@@ -6,7 +6,7 @@ type QuoteBandProps = {
 
 export function QuoteBand({ copy }: QuoteBandProps) {
   return (
-    <section className="border-y border-border bg-white py-5 sm:py-6">
+    <section className="border-y border-border py-5 sm:py-6">
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-5 text-center sm:px-8 md:flex-row md:text-left lg:px-12">
         <span className="text-2xl text-accent" aria-hidden="true">
           ✳

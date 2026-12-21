@@ -5,7 +5,7 @@ export const profile = {
   education: {
     primary: {
       qualification: {
-        en: "BS Food Science",
+        en: "BSc Nutrition and Dietetics",
         tr: "Beslenme ve Diyetetik",
       },
       institution: {
@@ -27,6 +27,7 @@ export const profile = {
   },
   linkedin: "https://www.linkedin.com/in/sule-hanne-kurt-b7618b213?utm_source=share_via&utm_content=profile&utm_medium=member_android",
   instagram: "https://www.instagram.com/dietitian.sule.hanne.kurt/?hl=en",
-  orcidId: "0000-0000-0000-0000",
-  medium: "https://medium.com/@your-medium-handle",
+  saglikca:
+    "https://saglikca.com.tr/uzmanlar/sule-hanne-kurt-6b21441a46d5e",
+  mantra: "https://dietitian.mantra.fit/list/dietitian/262013/sule-hanne-kurt",
 };

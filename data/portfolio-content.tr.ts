@@ -53,6 +53,16 @@ export const turkishPortfolioContent: PortfolioCopy = {
       "XII. Uluslararası Beslenme ve Diyetetik Kongresi Bildiri Kitapçığı",
     pages: "196–197. sayfalar · 2026",
     action: "Bildiri kitabını görüntüle",
+    trainingTitle: "Nutrition, Exercise and Sports",
+    trainingProvider: "Wageningen University & Research",
+    trainingDate: "23 Ocak – 16 Şubat 2025",
+    trainingTopics: [
+      "Egzersiz Fizyolojisi ve Metabolizma: Egzersize verilen fizyolojik ve metabolik yanıtları inceledim; enerji metabolizması, kas protein sentezi ve ergojenik yardımcılarla ilgili güncel bilimsel araştırmaları yorumladım.",
+      "Kanıta Dayalı Sporcu Beslenmesi: Atletik performans, toparlanma ve adaptasyon için bilimsel temelli beslenme stratejileri geliştirmek üzere makro ve mikro besin ögelerinin, hidrasyonun ve takviyelerin rollerini değerlendirdim.",
+    ],
+    certificateIdLabel: "Sertifika numarası",
+    certificateId: "d2c52db9a5f84c0e839889a83890b949",
+    certificateAction: "Sertifikayı görüntüle",
   },
   interests: {
     label: "Önem verdiklerim",
@@ -66,9 +76,9 @@ export const turkishPortfolioContent: PortfolioCopy = {
           "Beslenme bilimini günlük yaşam için anlaşılır, yararlı ve herkes için erişilebilir kılmak.",
       },
       {
-        title: "Gıda bilimi",
+        title: "Sporcu beslenmesi",
         description:
-          "Tükettiğimiz gıdaların ardındaki araştırmaları, bileşenleri ve süreçleri anlamak.",
+          "Fiziksel aktivite öncesi ve sonrasında enerji alımı, sıvı dengesi ve toparlanmaya yönelik kanıta dayalı yaklaşımları keşfetmek.",
       },
       {
         title: "Birey odaklı yaklaşım",
@@ -117,6 +127,10 @@ export const turkishPortfolioContent: PortfolioCopy = {
     introduction:
       "Gıda, bilim ve sağlıkla ilgilenen öğrenci ve mentorlarla tanışmayı isterim.",
     onlineLabel: "Beni çevrimiçi bulun",
+    saglikcaLabel: "Sağlıkça uzman profili",
+    mantraLabel: "Mantra uzman profili",
+    externalProfileNote:
+      "Bunlar, diğer diyetisyenlerin içeriklerine de yer veren üçüncü taraf platformlardaki kendi profillerime bağlantılardır.",
   },
   footer: {
     tagline: "Beslenme, diyetetik ve insan odaklı yaklaşım.",

@@ -29,10 +29,21 @@ const socialLinks = [
   },
 ];
 
+const professionalLinks = [
+  {
+    label: "saglikcaLabel" as const,
+    href: profile.saglikca,
+  },
+  {
+    label: "mantraLabel" as const,
+    href: profile.mantra,
+  },
+];
+
 export function ContactSection({ copy }: ContactSectionProps) {
   return (
     <section className="px-5 py-16 sm:px-8 sm:py-20" id="contact">
-      <Card className="mx-auto max-w-7xl overflow-hidden rounded-[2rem] border-0 bg-[#e8eee6] shadow-none">
+      <Card className="contact-surface mx-auto max-w-7xl overflow-hidden rounded-[2rem] border-0 shadow-none">
         <CardContent className="grid gap-8 p-6 sm:p-9 md:grid-cols-2 md:items-center md:p-12">
           <div>
             <p className="text-sm font-bold uppercase tracking-[0.16em] text-primary">
@@ -71,35 +82,22 @@ export function ContactSection({ copy }: ContactSectionProps) {
                   <ArrowUpRight aria-hidden="true" size={17} />
                 </a>
               ))}
-              <a
-                className="flex min-h-14 items-center justify-between gap-3 text-base font-semibold text-foreground transition-colors hover:text-primary"
-                href={`https://orcid.org/${profile.orcidId}`}
-                rel="noreferrer"
-                target="_blank"
-              >
-                <span className="flex items-center gap-3">
-                  <span className="grid size-5 place-items-center rounded-full bg-[#a6ce39] text-[0.6rem] font-bold text-white">
-                    iD
-                  </span>
-                  ORCID iD
-                </span>
-                <ArrowUpRight aria-hidden="true" size={17} />
-              </a>
-              <a
-                className="flex min-h-14 items-center justify-between gap-3 text-base font-semibold text-foreground transition-colors hover:text-primary"
-                href={profile.medium}
-                rel="noreferrer"
-                target="_blank"
-              >
-                <span className="flex items-center gap-3">
-                  <span className="grid size-5 place-items-center rounded-full bg-foreground font-serif text-xs text-white">
-                    M
-                  </span>
-                  Medium
-                </span>
-                <ArrowUpRight aria-hidden="true" size={17} />
-              </a>
+              {professionalLinks.map(({ label, href }) => (
+                <a
+                  className="flex min-h-14 items-center justify-between gap-3 text-base font-semibold text-foreground transition-colors hover:text-primary"
+                  href={href}
+                  key={label}
+                  rel="noreferrer"
+                  target="_blank"
+                >
+                  <span>{copy[label]}</span>
+                  <ArrowUpRight aria-hidden="true" size={17} />
+                </a>
+              ))}
             </div>
+            <p className="mt-4 text-sm leading-6 text-muted-foreground">
+              {copy.externalProfileNote}
+            </p>
           </div>
         </CardContent>
       </Card>

@@ -16,11 +16,11 @@ const lora = Lora({
 });
 
 export const metadata: Metadata = {
-  title: `${profile.name} | Food Science & Nutrition`,
+  title: `${profile.name} | Nutrition & Dietetics`,
   description:
     "A thoughtful, evidence-informed approach to nutrition, food, and everyday wellbeing.",
   openGraph: {
-    title: `${profile.name} | Food Science & Nutrition`,
+    title: `${profile.name} | Nutrition & Dietetics`,
     description:
       "A thoughtful, evidence-informed approach to nutrition, food, and everyday wellbeing.",
     type: "website",

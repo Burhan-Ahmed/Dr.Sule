@@ -25,7 +25,7 @@ export default async function Home({ searchParams }: HomeProps) {
     locale === "tr" ? turkishPortfolioContent : englishPortfolioContent;
 
   return (
-    <main className="overflow-hidden" lang={locale}>
+    <main className="portfolio-background overflow-hidden" lang={locale}>
       <SiteHeader copy={content.header} locale={locale} />
       <HeroSection copy={content.hero} locale={locale} />
       <QuoteBand copy={content.quote} />
